@@ -1,8 +1,6 @@
 # Glass Box: Deterministic AI Workflow Engine
 
-🔗 **[Live Demo](your-streamlit-link)** | 💼 **[LinkedIn](your-linkedin-link)** | 👤 Built by Shubham Gautam
-
-Glass Box is a transparent AI workflow engine that combines LLM-based extraction, enterprise data grounding, policy evaluation, schema validation, and human-in-the-loop escalation to safely automate operational decisions. Unlike black-box AI agents, Glass Box separates extraction, grounding, decisioning, and execution into independently auditable stages.
+Glass Box is a deterministic AI workflow engine that combines LLM-based extraction, enterprise data grounding, policy evaluation, schema validation, and human-in-the-loop escalation to safely automate operational decisions.
 
 ---
 
@@ -153,4 +151,4 @@ Building Glass Box reinforced several principles for AI product development:
 
 Former Product Manager at OYO, HomeToGo, and Aumio. Currently exploring practical applications of AI workflow automation, decision systems, and enterprise AI products.
 
-🔗 [LinkedIn](your-linkedin-link)
+🔗 [LinkedIn](https://www.linkedin.com/in/gautamshubham/)
