@@ -1,3 +1,5 @@
+🔗 [Live Demo](https://glass-box-cx-agent-nnudjss8a9zi9skg8tjzay.streamlit.app/)
+
 # Glass Box: Deterministic AI Workflow Engine
 
 Glass Box is a deterministic AI workflow engine that combines LLM-based extraction, enterprise data grounding, policy evaluation, schema validation, and human-in-the-loop escalation to safely automate operational decisions.
@@ -151,4 +153,4 @@ Building Glass Box reinforced several principles for AI product development:
 
 Former Product Manager at OYO, HomeToGo, and Aumio. Currently exploring practical applications of AI workflow automation, decision systems, and enterprise AI products.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/gautamshubham/)
+💼 [LinkedIn](https://www.linkedin.com/in/gautamshubham/)
